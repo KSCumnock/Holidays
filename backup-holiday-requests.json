@@ -11056,10 +11056,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 654,
@@ -11071,10 +11073,12 @@
     "isHalfDay": true,
     "halfDayPeriod": "afternoon",
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 655,
@@ -11086,10 +11090,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 656,
@@ -11101,10 +11107,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 657,
@@ -11116,10 +11124,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 658,
@@ -11131,10 +11141,12 @@
     "isHalfDay": true,
     "halfDayPeriod": "afternoon",
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 659,
@@ -11146,10 +11158,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-16",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 660,
@@ -11212,10 +11226,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-18",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 664,
@@ -11244,10 +11260,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "Summer Holidays",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-19",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 666,
@@ -11301,7 +11319,7 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-19",
     "requestType": "holiday",
     "deductFromHoliday": true,
@@ -11311,7 +11329,9 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31"
-    ]
+    ],
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 669,
@@ -11323,7 +11343,7 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-19",
     "requestType": "holiday",
     "deductFromHoliday": true,
@@ -11334,7 +11354,9 @@
       "2027-01-20",
       "2027-01-21",
       "2027-01-22"
-    ]
+    ],
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 670,
@@ -11380,10 +11402,12 @@
     "isHalfDay": true,
     "halfDayPeriod": "afternoon",
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-23",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 673,
@@ -11395,10 +11419,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-23",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 674,
@@ -11410,10 +11436,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-23",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 675,
@@ -11442,10 +11470,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-23",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 677,
@@ -11457,10 +11487,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-23",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 678,
@@ -11472,10 +11504,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-24",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Donna"
   },
   {
     "id": 679,
@@ -11521,10 +11555,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-24",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 682,
@@ -11553,10 +11589,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-24",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   },
   {
     "id": 684,
@@ -11619,10 +11657,12 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "pending",
+    "status": "approved",
     "submittedDate": "2026-11-26",
     "requestType": "holiday",
-    "deductFromHoliday": true
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Donna"
   },
   {
     "id": 688,
@@ -11657,5 +11697,56 @@
     "deductFromHoliday": false,
     "approvedDate": "2026-11-30",
     "approvedBy": "Stephen Armour"
+  },
+  {
+    "id": 690,
+    "employeeId": 35,
+    "employeeName": "Donna McClure",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "days": 0.5,
+    "isHalfDay": true,
+    "halfDayPeriod": "afternoon",
+    "reason": "",
+    "status": "approved",
+    "submittedDate": "2026-11-30",
+    "requestType": "holiday",
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Donna"
+  },
+  {
+    "id": 691,
+    "employeeId": 41,
+    "employeeName": "Gayle Todd",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "approved",
+    "submittedDate": "2026-11-30",
+    "requestType": "holiday",
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Donna"
+  },
+  {
+    "id": 692,
+    "employeeId": 42,
+    "employeeName": "Sean Kelly",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-07",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "approved",
+    "submittedDate": "2026-11-30",
+    "requestType": "holiday",
+    "deductFromHoliday": true,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Sean Kelly"
   }
 ]

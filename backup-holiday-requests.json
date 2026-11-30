@@ -11640,5 +11640,22 @@
     "deductFromHoliday": true,
     "approvedDate": "2026-11-27",
     "approvedBy": "Aimee K"
+  },
+  {
+    "id": 689,
+    "employeeId": 20,
+    "employeeName": "Dario Baldassarra",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "Stomach Bug",
+    "status": "approved",
+    "submittedDate": "2026-11-30",
+    "requestType": "sick",
+    "deductFromHoliday": false,
+    "approvedDate": "2026-11-30",
+    "approvedBy": "Stephen Armour"
   }
 ]

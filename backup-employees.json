@@ -35,7 +35,7 @@
     "id": 6,
     "name": "Billy Mathieson",
     "totalAllowance": 30,
-    "usedDays": 26.5,
+    "usedDays": 30,
     "includeSaturdayDeduction": false
   },
   {
@@ -56,7 +56,7 @@
     "id": 34,
     "name": "Codie Bottell",
     "totalAllowance": 30,
-    "usedDays": 28,
+    "usedDays": 29,
     "includeSaturdayDeduction": false
   },
   {
@@ -91,7 +91,7 @@
     "id": 22,
     "name": "David Cox",
     "totalAllowance": 30,
-    "usedDays": 24,
+    "usedDays": 28,
     "includeSaturdayDeduction": false
   },
   {
@@ -105,21 +105,21 @@
     "id": 35,
     "name": "Donna McClure",
     "totalAllowance": 30,
-    "usedDays": 30.5,
+    "usedDays": 31,
     "includeSaturdayDeduction": false
   },
   {
     "id": 12,
     "name": "Finlay Campbell",
     "totalAllowance": 30,
-    "usedDays": 21.5,
+    "usedDays": 22.5,
     "includeSaturdayDeduction": false
   },
   {
     "id": 41,
     "name": "Gayle Todd",
     "totalAllowance": 30,
-    "usedDays": 28,
+    "usedDays": 29,
     "includeSaturdayDeduction": false
   },
   {
@@ -133,14 +133,14 @@
     "id": 11,
     "name": "Harrison Hannah",
     "totalAllowance": 30,
-    "usedDays": 22,
+    "usedDays": 30,
     "includeSaturdayDeduction": false
   },
   {
     "id": 40,
     "name": "Ian Pollock",
     "totalAllowance": 24,
-    "usedDays": 17,
+    "usedDays": 18,
     "includeSaturdayDeduction": true
   },
   {
@@ -172,7 +172,7 @@
     "id": 43,
     "name": "Karen Kelly",
     "totalAllowance": 31,
-    "usedDays": 33.5,
+    "usedDays": 34.5,
     "includeSaturdayDeduction": false,
     "toilEarned": 1,
     "toilHistory": [
@@ -197,7 +197,7 @@
     "id": 4,
     "name": "Martin Wallace",
     "totalAllowance": 34,
-    "usedDays": 42,
+    "usedDays": 51,
     "includeSaturdayDeduction": false,
     "toilEarned": 4,
     "toilHistory": [
@@ -243,14 +243,14 @@
     "id": 42,
     "name": "Sean Kelly",
     "totalAllowance": 30,
-    "usedDays": 33,
+    "usedDays": 34,
     "includeSaturdayDeduction": false
   },
   {
     "id": 37,
     "name": "Sharleen Hamilton",
     "totalAllowance": 24,
-    "usedDays": 22,
+    "usedDays": 23,
     "includeSaturdayDeduction": false
   },
   {
@@ -292,7 +292,7 @@
     "id": 47,
     "name": "Tommy Samson",
     "totalAllowance": 30,
-    "usedDays": 26,
+    "usedDays": 40,
     "includeSaturdayDeduction": false
   },
   {

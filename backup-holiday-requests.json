@@ -11748,5 +11748,22 @@
     "deductFromHoliday": true,
     "approvedDate": "2026-11-30",
     "approvedBy": "Sean Kelly"
+  },
+  {
+    "id": 693,
+    "employeeId": 48,
+    "employeeName": "Colin Mitchell",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-01",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "text Chris sore head.",
+    "status": "approved",
+    "submittedDate": "2026-12-01",
+    "requestType": "sick",
+    "deductFromHoliday": false,
+    "approvedDate": "2026-12-01",
+    "approvedBy": "Karen Kelly"
   }
 ]

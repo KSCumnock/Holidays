@@ -112,7 +112,7 @@
     "id": 12,
     "name": "Finlay Campbell",
     "totalAllowance": 30,
-    "usedDays": 22.5,
+    "usedDays": 23,
     "includeSaturdayDeduction": false
   },
   {
@@ -140,7 +140,7 @@
     "id": 40,
     "name": "Ian Pollock",
     "totalAllowance": 24,
-    "usedDays": 18,
+    "usedDays": 23,
     "includeSaturdayDeduction": true
   },
   {

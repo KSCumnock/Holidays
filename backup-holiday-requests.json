@@ -12044,5 +12044,22 @@
     "deductFromHoliday": true,
     "approvedDate": "2026-12-03",
     "approvedBy": "Syephen Armour"
+  },
+  {
+    "id": 707,
+    "employeeId": 45,
+    "employeeName": "Stephen Armour",
+    "startDate": "2027-07-02",
+    "endDate": "2027-07-02",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "approved",
+    "submittedDate": "2026-12-05",
+    "requestType": "holiday",
+    "deductFromHoliday": true,
+    "approvedDate": "2026-12-05",
+    "approvedBy": "Stephen Armour"
   }
 ]

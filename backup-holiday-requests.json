@@ -10056,12 +10056,14 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "approved",
+    "status": "cancelled",
     "submittedDate": "2026-10-16",
     "requestType": "holiday",
     "deductFromHoliday": true,
     "approvedDate": "2026-10-16",
-    "approvedBy": "Stephen Armour"
+    "approvedBy": "Stephen Armour",
+    "cancelledDate": "2026-12-11",
+    "cancelledBy": "Stephen Armour"
   },
   {
     "id": 596,
@@ -11593,12 +11595,14 @@
     "isHalfDay": false,
     "halfDayPeriod": null,
     "reason": "",
-    "status": "approved",
+    "status": "cancelled",
     "submittedDate": "2026-11-24",
     "requestType": "holiday",
     "deductFromHoliday": true,
     "approvedDate": "2026-11-30",
-    "approvedBy": "Sean Kelly"
+    "approvedBy": "Sean Kelly",
+    "cancelledDate": "2026-12-11",
+    "cancelledBy": "David Cox"
   },
   {
     "id": 684,
@@ -12257,5 +12261,77 @@
     "deductFromHoliday": true,
     "approvedDate": "2026-12-11",
     "approvedBy": "Donna"
+  },
+  {
+    "id": 719,
+    "employeeId": 22,
+    "employeeName": "David Cox",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "pending",
+    "submittedDate": "2026-12-11",
+    "requestType": "holiday",
+    "deductFromHoliday": true
+  },
+  {
+    "id": 720,
+    "employeeId": 22,
+    "employeeName": "David Cox",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "pending",
+    "submittedDate": "2026-12-11",
+    "requestType": "holiday",
+    "deductFromHoliday": true
+  },
+  {
+    "id": 721,
+    "employeeId": 56,
+    "employeeName": "Ross Logan",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "approved",
+    "submittedDate": "2026-12-11",
+    "requestType": "holiday",
+    "deductFromHoliday": true,
+    "isBlockBooking": true,
+    "selectedDates": [
+      "2026-12-08"
+    ],
+    "approvedDate": "2026-12-11",
+    "approvedBy": "Stephen Armour"
+  },
+  {
+    "id": 722,
+    "employeeId": 56,
+    "employeeName": "Ross Logan",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "days": 1,
+    "isHalfDay": false,
+    "halfDayPeriod": null,
+    "reason": "",
+    "status": "approved",
+    "submittedDate": "2026-12-11",
+    "requestType": "holiday",
+    "deductFromHoliday": true,
+    "isBlockBooking": true,
+    "selectedDates": [
+      "2026-12-17"
+    ],
+    "approvedDate": "2026-12-11",
+    "approvedBy": "Stephen Armour"
   }
 ]
